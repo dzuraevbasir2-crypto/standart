@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Пользователь</title>
+</head>
+<body>
+
+<h1>Профиль пользователя</h1>
+
+<img id="userAvatar" width="120">
+
+<h2 id="userName"></h2>
+
+<p id="userPassword"></p>
+
+<p id="userPosts"></p>
+
+<button onclick="giveVerify()">
+✅ Выдать галочку
+</button>
+
+<button onclick="removeVerify()">
+❌ Забрать галочку
+</button>
+
+<button onclick="deleteUser()">
+🗑️ Удалить пользователя
+</button>
+
+<h2>Посты пользователя</h2>
+
+<div id="userPostsList"></div>
+
+<script src="admin-user.js"></script>
+
+</body>
+</html>

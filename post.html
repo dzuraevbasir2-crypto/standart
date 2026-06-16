@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пост</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="post-page">
+
+    <img id="postImage" src="" class="big-post">
+
+    <div class="post-actions">
+
+        <button onclick="likePost()">
+            <i class="fa-regular fa-heart"></i>
+        </button>
+
+        <button onclick="sharePost()">
+            <i class="fa-solid fa-arrow-up-from-bracket"></i>
+        </button>
+
+        <button onclick="savePost()">
+            <i class="fa-regular fa-bookmark"></i>
+        </button>
+
+    </div>
+
+    <div class="author-box">
+
+        <img id="authorAvatar" class="author-avatar">
+
+        <span id="authorName"></span>
+
+        <button onclick="followUser()" class="follow-btn">
+            Подписаться
+        </button>
+
+    </div>
+
+</div>
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>

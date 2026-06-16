@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профиль пользователя</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="user-profile">
+
+    <img id="userAvatar" class="avatar">
+
+    <h1 id="userName">Пользователь</h1>
+    <p id="userNick">@user</p>
+
+    <div class="stats">
+
+        <div>
+            <h2 id="postsCount">0</h2>
+            <p>Публикации</p>
+        </div>
+
+
+    </div>
+
+    <button id="followBtn">Подписаться</button>
+
+</div>
+
+<script>
+
+let nickname = localStorage.getItem("viewProfile");
+let avatar = localStorage.getItem("avatar");
+
+if (nickname) {
+
+    document.getElementById("userName").textContent =
+        localStorage.getItem("name") || nickname;
+
+    document.getElementById("userNick").textContent =
+        "@" + nickname;
+
+    document.getElementById("followersCount").textContent =
+        localStorage.getItem("followers_" + nickname) || 0;
+    if (avatar) {
+        document.getElementById("userAvatar").src = avatar;
+    }
+}
+
+let posts = JSON.parse(localStorage.getItem("posts")) || [];
+
+document.getElementById("postsCount").textContent = posts.length;
+
+let totalLikes = 0;
+
+posts.forEach(post => {
+    totalLikes += post.likes || 0;
+});
+
+document.getElementById("likesCount").textContent = totalLikes;
+</script>
+
+
+<script src="app.js"></script>
+
+</body>
+</html>

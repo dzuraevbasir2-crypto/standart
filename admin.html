@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Panel</title>
+</head>
+
+<body>
+
+<h1>Админ панель</h1>
+
+<p>Пользователей: <span id="usersCount"></span></p>
+<p>Постов: <span id="postsCount"></span></p>
+
+<h2>Пользователи</h2>
+<div id="usersList"></div>
+
+<h2>Посты</h2>
+<div id="postsList"></div>
+
+<hr>
+
+<h2>Добавить баннер</h2>
+
+<input type="file" id="bannerUpload" accept="image/*">
+
+<br><br>
+
+<button onclick="addBanner()">
+    Добавить баннер
+</button>
+
+<button onclick="deleteBanners()">
+    Удалить все баннеры
+</button>
+
+<script src="admin.js"></script>
+
+</body>
+</html>
